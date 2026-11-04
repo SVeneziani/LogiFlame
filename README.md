@@ -2,6 +2,8 @@
 
 ![LogiFlame — completed working prototype](Foto/IMG_3559.jpeg)
 
+[PCBWay project and PCB ordering](https://www.pcbway.com/project/shareproject/LogiFlame_Analog_LED_Flame_Effect_Without_a_Microcontroller_bb357984.html)
+
 **An analog LED flame effect. Three timers, no microcontroller, no firmware.**
 
 LogiFlame is a compact flame-effect driver designed and built by **Sergio Veneziani**. Three NE555 oscillators run at different rates. Their outputs are weighted and filtered, then an LM324 and a D882 regulate the LED current. The result is a flickering light pattern with apparent irregularity; it is not a true random generator.

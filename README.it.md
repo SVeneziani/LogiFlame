@@ -2,6 +2,8 @@
 
 ![LogiFlame — completed working prototype](Foto/IMG_3559.jpeg)
 
+[Progetto PCBWay e ordine delle schede](https://www.pcbway.com/project/shareproject/LogiFlame_Analog_LED_Flame_Effect_Without_a_Microcontroller_bb357984.html)
+
 **Una fiammella analogica: tre timer, nessun microcontrollore e nessun firmware.**
 
 Progetto di **Sergio Veneziani**, nato dagli esperimenti con i NE555 e diventato una piccola scheda SMD con contenitore dedicato.
