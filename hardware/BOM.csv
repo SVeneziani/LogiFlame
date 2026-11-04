@@ -1,0 +1,35 @@
+Reference,Value,Footprint,Notes
+C1,10u,Capacitor_SMD:C_0402_1005Metric,
+C2,3.3u,Capacitor_SMD:C_0402_1005Metric,
+C3,1u,Capacitor_SMD:C_0402_1005Metric,
+C4,10n,Capacitor_SMD:C_0402_1005Metric,
+C5,10n,Capacitor_SMD:C_0402_1005Metric,
+C6,10n,Capacitor_SMD:C_0402_1005Metric,
+C7,100n,Capacitor_SMD:C_0402_1005Metric,
+C8,100n,Capacitor_SMD:C_0402_1005Metric,
+C9,100n,Capacitor_SMD:C_0402_1005Metric,
+C10,10u,Capacitor_SMD:C_0402_1005Metric,
+C11,100n,Capacitor_SMD:C_0402_1005Metric,
+C12,100n,Capacitor_SMD:C_0402_1005Metric,
+C13,470u / 10V,Capacitor_THT:C_Radial_D6.3mm_H11.0mm_P2.50mm,
+D1,Bulb 3V / 200mA,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"External 3 V / 200 mA nominal bulb; this footprint is the connection, not an onboard LED."
+J1,Ingresso 5V / GND,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,
+Q1,D882,Package_TO_SOT_SMD:SOT-89-3_Handsoldering,"Verify manufacturer pinout: board expects 1=B, 2=C/tab, 3=E."
+R1,10k,Resistor_SMD:R_0402_1005Metric,
+R2,10k,Resistor_SMD:R_0402_1005Metric,
+R3,10k,Resistor_SMD:R_0402_1005Metric,
+R4,100k,Resistor_SMD:R_0402_1005Metric,
+R5,100k,Resistor_SMD:R_0402_1005Metric,
+R6,100k,Resistor_SMD:R_0402_1005Metric,
+R7,1k,Resistor_SMD:R_0402_1005Metric,
+R8,220k,Resistor_SMD:R_0402_1005Metric,
+R9,150k,Resistor_SMD:R_0402_1005Metric,
+R10,10k,Resistor_SMD:R_0402_1005Metric,
+R11,100k,Resistor_SMD:R_0402_1005Metric,
+R12,470,Resistor_SMD:R_0402_1005Metric,
+R13,1R 1% / 0.25W,Resistor_SMD:R_0402_1005Metric,"1 ohm sense resistor; verify actual 0402 power rating. Schematic text says 0.25 W, not established by the footprint."
+R14,10k,Resistor_SMD:R_0402_1005Metric,
+U1,NE555P,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Use NE555 in SOIC-8; the NE555P symbol value is inherited from a DIP variant.
+U2,NE555P,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Use NE555 in SOIC-8; the NE555P symbol value is inherited from a DIP variant.
+U3,NE555P,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Use NE555 in SOIC-8; the NE555P symbol value is inherited from a DIP variant.
+U4,LM324,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,

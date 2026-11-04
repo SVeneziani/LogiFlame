@@ -1,0 +1,212 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-04T15:39:43",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.0",
+    "schematic_parity": [
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 114.0
+                    },
+                    "uuid": "6b293408-7ebd-4446-a240-a4a1cc2b0e30"
+                },
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 86.0
+                    },
+                    "uuid": "25c1f8db-b16b-402a-8e6c-b4751d78b12b"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 133.0,
+                        "y": 114.0
+                    },
+                    "uuid": "776458fa-e185-4e9c-a8f2-5f2e4aa80420"
+                },
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 86.0
+                    },
+                    "uuid": "25c1f8db-b16b-402a-8e6c-b4751d78b12b"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 133.0,
+                        "y": 86.0
+                    },
+                    "uuid": "f353194b-ffa7-47f5-8149-bb74e5dfafcb"
+                },
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 86.0
+                    },
+                    "uuid": "25c1f8db-b16b-402a-8e6c-b4751d78b12b"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "(D1) non corrisponde al valore del simbolo (+ LED)",
+            "items": [
+                {
+                    "description": "Impronta D1",
+                    "pos": {
+                        "x": 154.0,
+                        "y": 106.96
+                    },
+                    "uuid": "061c07af-656a-4709-93b0-f867f93f4dc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "(J1) non corrisponde al valore del simbolo (+5V)",
+            "items": [
+                {
+                    "description": "Impronta J1",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 114.5
+                    },
+                    "uuid": "983aabad-9037-4dcc-8453-da54041fcb1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 86.0
+                    },
+                    "uuid": "25c1f8db-b16b-402a-8e6c-b4751d78b12b"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 114.0
+                    },
+                    "uuid": "6b293408-7ebd-4446-a240-a4a1cc2b0e30"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 133.0,
+                        "y": 114.0
+                    },
+                    "uuid": "776458fa-e185-4e9c-a8f2-5f2e4aa80420"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Impronta REF**",
+                    "pos": {
+                        "x": 133.0,
+                        "y": 86.0
+                    },
+                    "uuid": "f353194b-ffa7-47f5-8149-bb74e5dfafcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "LogiFlame.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Impronta 'Logo Ligicomm' non trovata nella libreria 'Logicomm'",
+            "items": [
+                {
+                    "description": "Impronta G***",
+                    "pos": {
+                        "x": 145.5,
+                        "y": 95.0
+                    },
+                    "uuid": "73b1c03f-4dbd-4bbb-bf3c-02b575f71e82"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}
