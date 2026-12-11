@@ -45,3 +45,8 @@ See the hardware notes before reproducing the design, especially the D882 pinout
 Design, PCB layout, soldering, enclosure and bench testing: **Sergio Veneziani**. Development and troubleshooting assistance: OpenAI ChatGPT/Codex.
 
 Original design contributions are shared under **CC BY-NC-SA 4.0**, following LogiVOX. Commercial use requires separate permission. This noncommercial license is not an open-source-hardware license under the OSHWA definition. See [LICENSE.md](LICENSE.md) for scope and third-party exclusions.
+
+
+## Related project
+
+[LogiStar](https://github.com/SVeneziani/LogiStar) adapts the LogiFlame circuit for a 3D-printed Christmas star with two warm-white LED bulbs.
